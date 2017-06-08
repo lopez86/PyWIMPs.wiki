@@ -26,3 +26,6 @@ So far, there is not much that is required for this package. To run, you will ne
 * Matplotlib
     - Matlab-style plotting in Python
     - https://matplotlib.org/
+
+## Documentation
+* LaTeX
