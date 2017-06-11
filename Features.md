@@ -10,6 +10,11 @@
 * Poisson frequentist upper limit (no background)
 * Feldman-Cousins confidence interval (known background rate)
 
+## Detector effects (det module)
+* Basic efficiency models: constant and logistic
+* Basic response models: ideal detector and Gaussian energy resolution
+* Experiment class to hold detector and physics models
+
 ## Monte Carlo-based sampling (mc module)
 * Weighted samples using uniform velocity throws
 * Weighted samples drawing from a Maxwellian (Gaussian) velocity distribution
@@ -22,16 +27,13 @@ cross section and halo models here. They may not work with alternative models.
 ## Examples
 * Some code to start training an MCMC model
 * Some code to compare the different sampling methods
+* An example of an annual modulation curve
 
 # Future
 
 ## Interactions
 * Inelastic dark matter scattering (small splitting between dark matter WIMPs and an excited state)
 * Coherent elastic neutrino scattering
-
-## Detector Effects
-* Efficiency
-* Resolution
 
 ## More
 * Likelihood fitting of parameters
