@@ -2,13 +2,15 @@
 
 ## Astronomy and Particle Physics (astro and xsec modules)
 * Basic cross section model
-* Several form factors
+* Several form factors for both spin-independent and spin-dependent interactions
 * Standard halo model velocity distribution
 * Halo mean direction and velocity
+* Nucleus to nucleon normalization
 
 ## Limit and interval setting (limits module)
 * Poisson frequentist upper limit (no background)
 * Feldman-Cousins confidence interval (known background rate)
+* CLs limits in a counting experiment.
 
 ## Detector effects (det module)
 * Basic efficiency models: constant and logistic
@@ -27,7 +29,7 @@ cross section and halo models here. They may not work with alternative models.
 ## Examples
 * Some code to start training an MCMC model
 * Some code to compare the different sampling methods
-* An example of an annual modulation curve
+* An example of an annual modulation curve (threaded and unthreaded versions)
 
 # Future
 
@@ -43,8 +45,6 @@ cross section and halo models here. They may not work with alternative models.
 * Spectrum and skymap plots
 * Cross section limit plots
 * Some ideas for daily modulation (directional) limits
-* Conversion of nuclear cross sections to nucleon cross sections
-* Documentation - improve comments & documentation in the code
 * Documentation - Explanation of physics, math, and stats used
 
 ## Possible ambitious future project:
